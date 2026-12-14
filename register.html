@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Titusjane High School</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+    <!-- TOP CONTACT BAR -->
+    <div class="top-bar">
+        <div class="contact-info">
+            <span>☎ +234 7032606375</span>
+            <span>✉ titusjaneschool@gmail.com</span>
+        </div>
+        <div class="social-links">
+            <span>f</span>
+            <span>▶</span>
+            <span>♪</span>
+            <span>𝕏</span>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="index.html" class="school-brand">
+            <img src="ht.png" alt="Titusjane School Logo">
+            <div>
+                <h2>TITUSJANE</h2>
+                <h2>HIGH SCHOOL</h2>
+                <p>Either the best or nothing</p>
+            </div>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="index.html#academics">Academics</a>
+            <a href="index.html#admissions">Admissions</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="index.html#news">News</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="login.html" class="login-nav">Login</a>
+        </nav>
+    </header>
+
+    <!-- REGISTRATION SECTION -->
+    <main class="register-hero">
+
+        <section class="register-left">
+
+            <div class="welcome-text">
+                <p class="small-heading">TITUSJANE HIGH SCHOOL PORTAL</p>
+                <h1>CREATE YOUR <span>ACCOUNT</span></h1>
+                <p class="description">
+                    Join the Titusjane school community and begin
+                    your academic journey with us.
+                </p>
+            </div>
+
+            <div class="register-card">
+
+                <div class="card-heading">
+                    <h2>STUDENT REGISTRATION</h2>
+                    <p>Fill in your details to create your account.</p>
+                </div>
+
+                <form id="registerForm">
+
+                    <label for="fullname">FULL NAME</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <label for="email">EMAIL ADDRESS</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <label for="username">USERNAME</label>
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Choose a username"
+                        autocomplete="username"
+                        required
+                    >
+
+                    <label for="password">PASSWORD</label>
+                    <div class="password-box">
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                        <button type="button" class="toggle-password"
+                            data-target="password">Show</button>
+                    </div>
+
+                    <label for="confirmPassword">CONFIRM PASSWORD</label>
+                    <div class="password-box">
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Enter your password again"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                        <button type="button" class="toggle-password"
+                            data-target="confirmPassword">Show</button>
+                    </div>
+
+                    <label class="terms">
+                        <input type="checkbox" id="terms" required>
+                        <span>
+                            I confirm that the information provided is correct
+                            and agree to the school's registration terms.
+                        </span>
+                    </label>
+
+                    <button type="submit" class="submit-btn">
+                        CREATE ACCOUNT →
+                    </button>
+
+                    <p id="message" class="message" role="status"></p>
+
+                </form>
+
+                <div class="login-text">
+                    Already have an account?
+                    <a href="login.html">Login here</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CLASSROOM IMAGE -->
+        <section class="register-right">
+            <div class="image-overlay">
+                <div class="image-caption">
+                    <h2>Either the best or nothing</h2>
+                    <p>
+                        Your future begins with knowledge,
+                        discipline and determination.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BOTTOM FEATURES -->
+    <section class="features">
+
+        <div class="feature">
+            <span>🎓</span>
+            <h3>Quality Education</h3>
+        </div>
+
+        <div class="feature">
+            <span>🏆</span>
+            <h3>Academic Excellence</h3>
+        </div>
+
+        <div class="feature">
+            <span>👨‍🏫</span>
+            <h3>Skilled Teachers</h3>
+        </div>
+
+        <div class="feature">
+            <span>🛡️</span>
+            <h3>Safe Environment</h3>
+        </div>
+
+        <div class="feature">
+            <span>⭐</span>
+            <h3>Holistic Development</h3>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Titusjane High School. All Rights Reserved.
+    </footer>
+
+    <script src="register.js"></script>
+
+</body>
+</html>

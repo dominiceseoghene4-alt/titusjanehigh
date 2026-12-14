@@ -1,0 +1,733 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f8ff;
+    color: #102b57;
+    line-height: 1.7;
+}
+
+/* TOP CONTACT BAR */
+
+.top-bar {
+    min-height: 37px;
+    background: #071f59;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 5%;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.contact-info {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.social-links {
+    display: flex;
+    gap: 22px;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    min-height: 95px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+    gap: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+.school-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.school-brand img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+}
+
+.school-brand h2 {
+    font-size: 20px;
+    line-height: 1.1;
+    font-weight: 1000;
+    color: #102b57;
+}
+
+.school-brand p {
+    font-size: 11px;
+    font-weight: 800;
+    margin-top: 6px;
+    color: #102b57;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #102344;
+    font-size: 13px;
+    font-weight: 900;
+    transition: .3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #0879e8;
+}
+
+.navbar nav .login-nav {
+    background: #102f83;
+    color: white;
+    padding: 13px 23px;
+    border-radius: 30px;
+}
+
+/* GENERAL SECTION STYLING */
+
+.section-padding {
+    padding: 80px 6%;
+}
+
+.eyebrow {
+    color: #0879e8;
+    font-size: 12px;
+    font-weight: 1000;
+    letter-spacing: 2.5px;
+    margin-bottom: 12px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    color: #082d70;
+    font-size: clamp(26px, 4vw, 40px);
+    font-weight: 1000;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: #62738c;
+    font-weight: 700;
+}
+
+/* HERO */
+
+.academic-hero {
+    min-height: 450px;
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(3,22,70,.97), rgba(4,63,137,.82)),
+        url("images/academics-hero.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 780px;
+}
+
+.academic-hero .eyebrow {
+    color: #52baff;
+}
+
+.academic-hero h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 1000;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.academic-hero h1 span {
+    color: #43adff;
+}
+
+.academic-hero .hero-content > p:not(.eyebrow) {
+    font-size: 17px;
+    color: #e0edff;
+    font-weight: 700;
+    max-width: 700px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons,
+.cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 14px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 1000;
+    transition: .3s;
+}
+
+.primary-btn {
+    background: #0879e8;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #36aaff;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    color: white;
+    border: 2px solid #75bfff;
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: #082d70;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    background: white;
+}
+
+.intro-content {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 45px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.intro-image {
+    height: 440px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,35,85,.13);
+}
+
+.intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.intro-text h3 {
+    font-size: 28px;
+    font-weight: 1000;
+    line-height: 1.3;
+    color: #082d70;
+    margin-bottom: 18px;
+}
+
+.intro-text p {
+    color: #526780;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* DEPARTMENT SECTIONS */
+
+.departments {
+    background: #f4f8ff;
+}
+
+.department {
+    max-width: 1250px;
+    margin: 0 auto 65px;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,35,85,.08);
+    border: 1px solid #e0eaf8;
+}
+
+.department:last-child {
+    margin-bottom: 0;
+}
+
+.department-image {
+    width: 100%;
+    height: 390px;
+    position: relative;
+    overflow: hidden;
+    background: #dcecff;
+}
+
+.department-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.department-label {
+    position: absolute;
+    left: 25px;
+    bottom: 25px;
+    background: #0879e8;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 1000;
+    letter-spacing: 1px;
+}
+
+.department-content {
+    padding: 45px;
+}
+
+.department-small {
+    color: #0879e8;
+    font-size: 12px;
+    font-weight: 1000;
+    letter-spacing: 2px;
+}
+
+.department-content > h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 1000;
+    color: #082d70;
+    margin: 7px 0 15px;
+}
+
+.department-description {
+    font-size: 18px;
+    font-weight: 800;
+    color: #0879e8;
+    max-width: 900px;
+    margin-bottom: 15px;
+}
+
+.department-content > p:not(.department-small):not(.department-description) {
+    color: #526780;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.department-content > h3 {
+    font-size: 22px;
+    color: #082d70;
+    font-weight: 1000;
+    margin: 35px 0 20px;
+}
+
+/* SUBJECT CARDS */
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.subject-card {
+    background: #f0f6ff;
+    border: 1px solid #d9e8fc;
+    border-radius: 9px;
+    padding: 22px 17px;
+    transition: .3s;
+}
+
+.subject-card:hover {
+    background: #e0efff;
+    border-color: #0879e8;
+    transform: translateY(-5px);
+}
+
+.subject-card span {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.subject-card h4 {
+    font-size: 16px;
+    font-weight: 1000;
+    color: #082d70;
+    margin-bottom: 8px;
+}
+
+.subject-card p {
+    font-size: 13px;
+    font-weight: 600;
+    color: #62738c;
+    line-height: 1.7;
+}
+
+/* DEPARTMENT NOTE */
+
+.department-note {
+    margin-top: 30px;
+    padding: 25px;
+    border-left: 5px solid #0879e8;
+    background: #eaf4ff;
+    border-radius: 5px;
+}
+
+.department-note h3 {
+    color: #082d70;
+    font-size: 17px;
+    font-weight: 1000;
+    margin-bottom: 8px;
+}
+
+.department-note p {
+    color: #526780;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* LEARNING APPROACH */
+
+.learning-section {
+    background: white;
+}
+
+.learning-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.learning-card {
+    padding: 30px 25px;
+    background: #f1f6ff;
+    border-radius: 10px;
+    border-bottom: 4px solid #0879e8;
+    transition: .3s;
+}
+
+.learning-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,35,85,.1);
+}
+
+.learning-card span {
+    font-size: 35px;
+}
+
+.learning-card h3 {
+    font-size: 20px;
+    color: #082d70;
+    font-weight: 1000;
+    margin: 13px 0 8px;
+}
+
+.learning-card p {
+    font-size: 14px;
+    color: #62738c;
+    font-weight: 600;
+}
+
+/* STUDENT DEVELOPMENT */
+
+.student-development {
+    padding: 85px 8%;
+    color: white;
+    background:
+        linear-gradient(rgba(3,23,72,.94), rgba(3,23,72,.94)),
+        url("images/academics-development.jpg") center/cover no-repeat;
+}
+
+.development-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.development-content .eyebrow {
+    color: #52baff;
+}
+
+.development-content h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.25;
+    font-weight: 1000;
+    margin-bottom: 20px;
+}
+
+.development-content p:not(.eyebrow) {
+    color: #dcecff;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.development-content .primary-btn {
+    margin-top: 18px;
+}
+
+/* ADMISSIONS CTA */
+
+.admissions-cta {
+    text-align: center;
+    padding: 75px 6%;
+    background: #e4f1ff;
+}
+
+.admissions-cta h2 {
+    color: #082d70;
+    font-size: clamp(27px, 4vw, 40px);
+    font-weight: 1000;
+    margin-bottom: 15px;
+}
+
+.admissions-cta > p:not(.eyebrow) {
+    max-width: 720px;
+    margin: 0 auto 25px;
+    color: #526780;
+    font-weight: 700;
+}
+
+.cta-buttons {
+    justify-content: center;
+}
+
+.cta-buttons a {
+    display: inline-block;
+    padding: 14px 22px;
+    background: #0879e8;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 1000;
+    transition: .3s;
+}
+
+.cta-buttons a:hover {
+    background: #062b78;
+}
+
+/* BOTTOM FEATURES */
+
+.features {
+    background: #0b286b;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 22px 3%;
+}
+
+.feature {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-right: 1px solid rgba(255,255,255,.4);
+}
+
+.feature:last-child {
+    border: none;
+}
+
+.feature span {
+    font-size: 27px;
+}
+
+.feature h3 {
+    font-size: 12px;
+    font-weight: 1000;
+}
+
+footer {
+    text-align: center;
+    background: #061b49;
+    color: white;
+    padding: 18px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+footer p + p {
+    margin-top: 5px;
+    color: #8dcaff;
+}
+
+/* TABLETS */
+
+@media (max-width: 1050px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .subject-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .intro-content {
+        gap: 25px;
+    }
+}
+
+/* SMALLER SCREENS */
+
+@media (max-width: 750px) {
+    .intro-content {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-image {
+        height: 300px;
+    }
+
+    .department-image {
+        height: 270px;
+    }
+
+    .department-content {
+        padding: 28px 22px;
+    }
+
+    .learning-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature {
+        border: none;
+    }
+
+    .section-padding {
+        padding: 55px 5%;
+    }
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 500px) {
+    .top-bar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .social-links {
+        display: none;
+    }
+
+    .contact-info {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .academic-hero {
+        min-height: 420px;
+        padding: 55px 6%;
+    }
+
+    .academic-hero .hero-content > p:not(.eyebrow) {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .department-image {
+        height: 220px;
+    }
+
+    .department-label {
+        left: 12px;
+        bottom: 12px;
+        font-size: 10px;
+    }
+
+    .department-content {
+        padding: 23px 16px;
+    }
+
+    .department-description {
+        font-size: 15px;
+    }
+
+    .department-content > p:not(.department-small):not(.department-description) {
+        font-size: 13px;
+    }
+
+    .subject-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .subject-card {
+        padding: 15px 11px;
+    }
+
+    .subject-card h4 {
+        font-size: 14px;
+    }
+
+    .subject-card p {
+        font-size: 12px;
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .development-content h2 {
+        font-size: 28px;
+    }
+}

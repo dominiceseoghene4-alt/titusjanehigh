@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Titusjane High School</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <!-- TOP CONTACT BAR -->
+    <div class="top-bar">
+        <div class="contact-info">
+            <span>☎ +234 7032606375</span>
+            <span>✉ titusjaneschool@gmail.com</span>
+        </div>
+
+        <div class="social-links">
+            <span>f</span>
+            <span>▶</span>
+            <span>♪</span>
+            <span>𝕏</span>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="school-brand">
+            <img src="ht.png" alt="Titusjane School Logo">
+
+            <div>
+                <h2>TITUSJANE</h2>
+                <h2>HIGH SCHOOL</h2>
+                <p>Either the best or nothing</p>
+            </div>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="index.html#academics">Academics</a>
+            <a href="index.html#admissions">Admissions</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="index.html#news">News</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="login.html" class="login-nav active">♟ Login</a>
+        </nav>
+
+    </header>
+
+    <!-- MAIN LOGIN SECTION -->
+    <main class="login-hero">
+
+        <section class="login-left">
+
+            <div class="welcome-text">
+                <p class="small-heading">TITUSJANE HIGH SCHOOL PORTAL</p>
+
+                <h1>WELCOME <span>BACK!</span></h1>
+
+                <p class="description">
+                    Access your school portal to stay connected with
+                    your academic journey.
+                </p>
+            </div>
+
+            <div class="login-card">
+
+                <div class="card-heading">
+                    <h2>PORTAL LOGIN</h2>
+                    <p>Enter your account details to continue.</p>
+                </div>
+
+                <form id="loginForm">
+
+                    <label for="email">EMAIL OR USERNAME</label>
+
+                    <input
+                        type="text"
+                        id="email"
+                        placeholder="Enter your email or username"
+                        autocomplete="username"
+                        required
+                    >
+
+                    <label for="password">PASSWORD</label>
+
+                    <div class="password-box">
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button type="button" id="togglePassword">
+                            Show
+                        </button>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember">
+                            <input type="checkbox" id="remember">
+                            Remember me
+                        </label>
+
+                        <a href="forgot-password.html">
+                            Forgot password?
+                        </a>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        LOGIN TO PORTAL →
+                    </button>
+
+                    <p id="message" class="message"></p>
+
+                </form>
+
+                <div class="register-text">
+                    Don't have an account?
+                    <a href="register.html">Register here</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CLASSROOM IMAGE -->
+        <section class="login-right">
+            <div class="image-overlay">
+                <div class="image-caption">
+                    <h2>Either the best or nothing</h2>
+
+                    <p>
+                        Building a brighter future through quality
+                        education, discipline and innovation.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BOTTOM FEATURES -->
+    <section class="features">
+
+        <div class="feature">
+            <span>🎓</span>
+            <h3>Quality Education</h3>
+        </div>
+
+        <div class="feature">
+            <span>🏆</span>
+            <h3>Academic Excellence</h3>
+        </div>
+
+        <div class="feature">
+            <span>👨‍🏫</span>
+            <h3>Skilled Teachers</h3>
+        </div>
+
+        <div class="feature">
+            <span>🛡️</span>
+            <h3>Safe Environment</h3>
+        </div>
+
+        <div class="feature">
+            <span>⭐</span>
+            <h3>Holistic Development</h3>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Titusjane High School. All Rights Reserved.
+    </footer>
+
+    <script src="login.js"></script>
+
+</body>
+</html>
